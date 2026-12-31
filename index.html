@@ -1,457 +1,989 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dominic Biyasha | Developer Portfolio</title>
+
+    <meta name="description" content="Dominic Biyasha - Computer Science student, Python developer and AI & ML enthusiast.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="logo.png">
-    <title>Portfolio Website</title>
 </head>
 
 <body>
-    <div id="progress-bar"></div>
-    <div id="loader">
 
-        <div class="loader-content">
+    <!-- NAVBAR -->
+    <header class="header">
+        <a href="#home" class="logo">DB<span>.</span></a>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            
+            <a href="#portfolio">Portfolio</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="theme-btn" id="theme-btn" aria-label="Switch theme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/dominic-biyasha/" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://github.com/Biyasha" target="_blank" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+            </div>
+
+            <p class="intro">HELLO, I'M</p>
 
             <h1>Dominic <span>Biyasha</span></h1>
 
-            <p>My Portfolio</p>
+            <h2 class="typing-text">
+                <span id="typing"></span><span class="cursor">|</span>
+            </h2>
 
-            <div class="loading-bar">
-                <div class="loading-fill"></div>
-            </div>
+            <p class="description">
+                Computer Science and Engineering student specializing
+                in Artificial Intelligence and Machine Learning.
+                Passionate about technology, software development
+                and building practical solutions.
+            </p>
 
-            <h3>Loading...</h3>
-
-        </div>
-
-    </div>
-    <header>
-        <a href="#" class="logo">Dominic Biyasha</a>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#skills">Skills</a>
-            <a href="#education">Education</a>
-            <a href="#certificates">Certificates</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-
-        </nav>
-    </header>
-    <section class="home" id="home">
-        <div class="home-img">
-            <img src="main.jpg" alt="">
-        </div>
-        <div class="home-content">
-            <h1>Hi, It's <span>Dominic Biyasha</span></h1>
-            <h3 class="typing-text">I'm a <span> </span></h3>
-
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/dominic-biyasha/"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/Biyasha"><i class="fa-brands fa-github"></i></a>
-                <a href="https://x.com/DBiyasha"><i class="fa-brands fa-twitter"></i></a>
-            </div>
             <div class="home-buttons">
-
-                <a href="hire.html" class="btn">
-                    <i class="fa-solid fa-briefcase"></i>
-                    Hire Me
+                <a href="#contact" class="btn primary-btn">
+                    Contact Me <i class="fa-solid fa-paper-plane"></i>
                 </a>
 
-                <a href="resume/Dominic_Biyasha_Resume.pdf" class="btn" target="_blank">
+                <a href="resume\Dominic_Biyasha_A_Resume.pdf"
+                   class="btn secondary-btn" target="_blank">
+                    View Resume <i class="fa-solid fa-file-arrow-down"></i>
+                </a>
+            </div>
 
-                    <i class="fa-solid fa-file-arrow-down"></i>
-                    Resume
+        </div>
 
+
+        <!-- PROFILE IMAGE -->
+        <div class="home-image">
+            <div class="image-shape">
+                <img src="main.jpg" alt="Dominic Biyasha">
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down">
+            Scroll Down <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    
+    
+    <section class="about-section" id="about">
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <h2 class="about-heading">
+                    LET ME <span>INTRODUCE</span> MYSELF
+                </h2>
+
+                <p>
+                    Hello! I'm <strong>Dominic Biyasha</strong>, a Computer
+                    Science and Engineering undergraduate specializing
+                    in Artificial Intelligence and Machine Learning.
+                </p>
+
+                <p>
+                    I'm passionate about programming, exploring new
+                    technologies and building practical solutions.
+                </p>
+
+                <p>
+                    My interests include
+                    <span class="highlight">Python Programming</span>,
+                    <span class="highlight">Software Development</span>
+                    and <span class="highlight">Web Technologies</span>.
+                </p>
+
+                <p>
+                    I'm also developing my knowledge in
+                    <span class="highlight">Cloud Computing and DevOps</span>
+                    as I work towards becoming a skilled technology
+                    professional.
+                </p>
+
+
+            </div>
+
+            <div class="about-image">
+                <div class="about-image-glow">
+                    <img src="main.jpg" alt="Dominic Biyasha">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="find-me">
+            <h2>FIND ME <span>ON</span></h2>
+            <p>Feel free to connect with me.</p>
+
+            <div class="find-socials">
+                <a href="https://github.com/Biyasha" target="_blank" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
                 </a>
 
+                <a href="https://www.linkedin.com/in/dominic-biyasha/" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <button type="button"
+                        id="open-contact-modal-social"
+                        class="social-email-btn"
+                        aria-label="Open contact form">
+                    <i class="fa-solid fa-envelope"></i>
+                </button>
             </div>
-        </div>
-    </section>
-    <section class="skills" id="skills">
-        <h2 class="heading">My <span>Skills</span></h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <i class="fa-brands fa-html5"></i>
-                <h3>HTML</h3>
-                <div class="progress-bar">
-                    <span style="width:95%"></span>
-                </div>
-                <p>95%</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fa-brands fa-css3-alt"></i>
-                <h3>CSS</h3>
-                <div class="progress-bar">
-                    <span style="width:90%"></span>
-                </div>
-                <p>90%</p>
-            </div>
-
-
-            <div class="skill-card">
-                <i class="fa-brands fa-python"></i>
-                <h3>Python</h3>
-                <div class="progress-bar">
-                    <span style="width:88%"></span>
-                </div>
-                <p>88%</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fa-solid fa-database"></i>
-                <h3>SQL</h3>
-                <div class="progress-bar">
-                    <span style="width:80%"></span>
-                </div>
-                <p>80%</p>
-            </div>
-
-            <div class="skill-card">
-                <i class="fa-brands fa-github"></i>
-                <h3>Git & GitHub</h3>
-                <div class="progress-bar">
-                    <span style="width:85%"></span>
-                </div>
-                <p>85%</p>
-            </div>
-
-        </div>
-    </section>
-    <section class="education" id="education">
-
-        <h2 class="heading">My <span>Education</span></h2>
-
-        <div class="education-container">
-
-            <div class="education-box">
-                <div class="education-content">
-                    <div class="year">
-                        <i class="fas fa-calendar-alt"></i> 2022
-                    </div>
-                    <h3>SSLC (10th Standard)</h3>
-                    <p>Holy Cross Anglo-Indian Higher Secondary School</p>
-                </div>
-            </div>
-
-            <div class="education-box">
-                <div class="education-content">
-                    <div class="year">
-                        <i class="fas fa-calendar-alt"></i> 2024
-                    </div>
-                    <h3>HSC (12th Standard)</h3>
-                    <p>Holy Cross Anglo-Indian Higher Secondary School</p>
-                </div>
-            </div>
-
-            <div class="education-box">
-                <div class="education-content">
-                    <div class="year">
-                        <i class="fas fa-calendar-alt"></i> 2025 - 2029
-                    </div>
-                    <h3>B.E. Computer Science and Engineering (AI & ML)</h3>
-                    <p>KGiSL Institute of Technology</p>
-                </div>
-            </div>
-
         </div>
 
     </section>
-    <section class="certificates" id="certificates">
 
-        <h2 class="heading">My <span>Certificates</span></h2>
 
-        <div class="certificate-container">
 
-            <div class="certificate-card">
-                <i class="fa-solid fa-code"></i>
-                <h3>Build Your Own Static Website</h3>
-                <p>NxtWave CCBP 4.0 Academy</p>
-                <span>November 2025</span>
+    <!-- SKILLS SECTION -->
+
+    <section class="section" id="skills">
+
+        <p class="section-label">MY TECHNICAL TOOLKIT</p>
+
+        <h2 class="section-title">
+            Technical <span>Skills</span>
+        </h2>
+
+        <p class="skills-description">
+            Technologies and tools I use for programming,
+            development and continuous learning.
+        </p>
+
+        <div class="skills-category-grid">
+
+            <!-- Programming -->
+            <div class="skills-category">
+                <div class="category-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <h3>Programming & Scripting</h3>
+
+                <div class="skill-tags">
+                    <span><i class="fa-brands fa-python"></i> Python</span>
+                    <span><i class="fa-solid fa-database"></i> SQL</span>
+                    <span><i class="fa-brands fa-js"></i> JavaScript (Basic)</span>
+                </div>
             </div>
 
-            <div class="certificate-card">
-                <i class="fa-solid fa-laptop-code"></i>
-                <h3>Build Your Own Responsive Website</h3>
-                <p>NxtWave CCBP 4.0 Academy</p>
-                <span>January 2026</span>
+            <!-- Web Technologies -->
+            <div class="skills-category">
+                <div class="category-icon">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+
+                <h3>Web Technologies</h3>
+
+                <div class="skill-tags">
+                    <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                    <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                </div>
             </div>
 
-            <div class="certificate-card">
-                <i class="fa-solid fa-database"></i>
-                <h3>Introduction to Databases (SQL)</h3>
-                <p>NxtWave CCBP 4.0 Academy</p>
-                <span>April 2026</span>
+            <!-- Development Tools -->
+            <div class="skills-category">
+                <div class="category-icon">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+
+                <h3>Development & Version Control</h3>
+
+                <div class="skill-tags">
+                    <span><i class="fa-brands fa-git-alt"></i> Git</span>
+                    <span><i class="fa-brands fa-github"></i> GitHub</span>
+                    <span><i class="fa-solid fa-code"></i> VS Code</span>
+                </div>
             </div>
 
-            <div class="certificate-card">
-                <i class="fa-brands fa-python"></i>
-                <h3>Python Programming</h3>
-                <p>CSC Computer Education</p>
-                <span>2024</span>
-            </div>
+            <!-- Development Environments -->
+            <div class="skills-category">
+                <div class="category-icon">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
 
-            <div class="certificate-card">
-                <i class="fa-solid fa-trophy"></i>
-                <h3>STEM Project Expo</h3>
-                <p>Third Prize - KGiSL Institute of Technology</p>
-                <span>2026</span>
-            </div>
+                <h3>Development Environments</h3>
 
-            <div class="certificate-card">
-                <i class="fa-solid fa-medal"></i>
-                <h3>PyExpo 2026</h3>
-                <p>Participation Certificate</p>
-                <span>2026</span>
+                <div class="skill-tags">
+                    <span><i class="fa-solid fa-book"></i> Jupyter Notebook</span>
+                    <span><i class="fa-solid fa-cloud"></i> Google Colab</span>
+                </div>
             </div>
 
         </div>
 
     </section>
-    <section class="projects" id="projects">
+    
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="portfolio">
 
-        <h2 class="heading">My <span>Projects</span></h2>
+        <p class="section-label">WHAT I'VE BUILT</p>
 
-        <div class="project-container">
+        <h2 class="section-title">
+            My <span>Projects</span>
+        </h2>
 
-            <div class="project-card">
+        <p class="projects-description">
+            A collection of projects where I've applied my
+            technical knowledge to build practical solutions.
+        </p>
 
-                <div class="project-image">
-                    <i class="fa-solid fa-file-excel"></i>
+        <div class="projects-grid">
+
+            <!-- PROJECT 01 -->
+            <article class="project-card">
+
+                <div class="project-visual project-ai">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    <span class="project-number">01</span>
                 </div>
 
-                <div class="project-content">
+                <div class="project-info">
 
-                    <h3>PyXcel Automator</h3>
+                    <span class="project-type">GENERATIVE AI</span>
+
+                    <h3>AI StudyMate</h3>
 
                     <p>
-                        An AI-powered desktop application that automates Excel
-                        operations such as cleaning datasets, merging sheets,
-                        sorting, filtering, report generation, and smart data
-                        visualization through an easy-to-use interface.
+                        An AI-powered document learning companion
+                        that helps students interact with PDF study
+                        materials through document Q&A, summaries,
+                        quizzes and flashcards.
                     </p>
 
-                    <div class="project-features">
-
-                        <span>✓ Data Cleaning</span>
-                        <span>✓ Excel Merge</span>
-                        <span>✓ Sort & Filter</span>
-                        <span>✓ Charts</span>
-                        <span>✓ AI Automation</span>
-
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>PyMuPDF</span>
+                        <span>Gemini</span>
+                        <span>ChromaDB</span>
                     </div>
 
-                    <div class="tech-stack">
+                    <div class="project-status ongoing">
+                        <i class="fa-solid fa-circle"></i>
+                        Testing & Refinement
+                    </div>
 
+                    <div class="project-links">
+                        <a href="https://github.com/Biyasha/AI_Studymate"
+                        target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                            Source Code
+                        </a>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- PROJECT 02 -->
+            <article class="project-card">
+
+                <div class="project-visual project-pyxcel">
+                    <i class="fa-solid fa-file-excel"></i>
+                    <span class="project-number">02</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-type">DESKTOP APPLICATION</span>
+
+                    <h3>PyXcel</h3>
+
+                    <p>
+                        An AI-powered spreadsheet desktop application
+                        for Excel automation, data cleaning, formula
+                        generation, pivot tables, charts and PDF export.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>PySide6</span>
+                        <span>Pandas</span>
+                        <span>OpenPyXL</span>
+                        <span>Ollama</span>
+                    </div>
+
+                    <div class="project-status">
+                        <i class="fa-solid fa-users"></i>
+                        Team Project · KiTE Development Team
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/PyExpo2K26/PY26028"
+                        target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                            Source Code
+                        </a>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- PROJECT 03 -->
+            <article class="project-card">
+
+                <div class="project-visual project-titanic">
+                    <i class="fa-solid fa-ship"></i>
+                    <span class="project-number">03</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-type">DATA SCIENCE</span>
+
+                    <h3>Titanic EDA</h3>
+
+                    <p>
+                        An exploratory data analysis project using
+                        the Titanic dataset to investigate passenger
+                        survival patterns, clean data and discover
+                        meaningful insights.
+                    </p>
+
+                    <div class="project-tags">
                         <span>Python</span>
                         <span>Pandas</span>
-
-                        <span>PySide6</span>
-                        <span>Git</span>
-
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
                     </div>
 
-                    <div class="project-buttons">
+                    <div class="project-status completed">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Completed
+                    </div>
 
-                        <a href="https://github.com/Biyasha/PyXcel.git" target="_blank" class="btn">
-                            <i class="fab fa-github"></i> GitHub
+                    <div class="project-links">
+                        <a href="https://github.com/Biyasha/InternCircle-Data-Science-Projects/tree/f4422ae659b92e3c846c97f714533da28c49444c/Project-01-Titanic-EDA"
+                        target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                            Source Code
                         </a>
-
                     </div>
 
                 </div>
+            </article>
 
-            </div>
+
+            <!-- PROJECT 04 -->
+            <article class="project-card">
+
+                <div class="project-visual project-visualization">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span class="project-number">04</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-type">DATA VISUALIZATION</span>
+
+                    <h3>Data Visualization</h3>
+
+                    <p>
+                        A data visualization project exploring the
+                        restaurant Tips dataset through statistical
+                        charts, relationship analysis and a
+                        consolidated visualization dashboard.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
+                    </div>
+
+                    <div class="project-status completed">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Completed
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Biyasha/InternCircle-Data-Science-Projects/tree/f4422ae659b92e3c846c97f714533da28c49444c/Project-02-Data-Visualization"
+                        target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                            Source Code
+                        </a>
+                    </div>
+
+                </div>
+            </article>
 
         </div>
 
     </section>
-    <section class="contact" id="contact">
 
-        <h2 class="heading">Contact <span>Me</span></h2>
 
-        <div class="contact-info">
+    <!-- EXPERIENCE SECTION -->
+    <section class="section experience-section" id="experience">
 
-            <div class="contact-card">
-                <i class="fas fa-envelope"></i>
-                <div>
-                    <h3>Email</h3>
-                    <a href="mailto:dominicbiyasha@gmail.com">
-                        dominicbiyasha@gmail.com
-                    </a>
+        <p class="section-label">MY PROFESSIONAL JOURNEY</p>
+
+        <h2 class="section-title">
+            Experience & <span>Programs</span>
+        </h2>
+
+        <p class="experience-description">
+            Exploring technology, gaining practical experience
+            and continuously developing my professional skills.
+        </p>
+
+        <div class="experience-timeline">
+
+            <!-- DEVNEST -->
+            <article class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-brain"></i>
                 </div>
-            </div>
 
-            <div class="contact-card">
-                <i class="fas fa-phone"></i>
-                <div>
-                    <h3>Phone</h3>
-                    <a href="tel:+917397110457">
-                        +91 7397110457
-                    </a>
+                <div class="experience-content">
+
+                    <div class="experience-top">
+                        <span class="experience-type">
+                            GENERATIVE AI
+                        </span>
+
+                        <span class="experience-date">
+                            Dec 2026 – Jan 2027 · Online
+                        </span>
+                    </div>
+
+                    <h3>DevNest</h3>
+
+                    <h4>Generative AI Internship</h4>
+
+                    <p>
+                        Participating in a Generative AI internship,
+                        gaining practical exposure to AI application
+                        development and working on an AI-powered
+                        learning companion.
+                    </p>
+
+                    <span class="experience-status ongoing">
+                        <i class="fa-solid fa-circle"></i>
+                        Ongoing
+                    </span>
+
                 </div>
-            </div>
+            </article>
 
-            <div class="contact-card">
-                <i class="fas fa-location-dot"></i>
-                <div>
-                    <h3>Location</h3>
-                    <p>Coimbatore, India</p>
+
+            <!-- INTERN CIRCLE -->
+            <article class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-chart-column"></i>
                 </div>
-            </div>
 
-            <div class="contact-card">
-                <i class="fab fa-github"></i>
-                <div>
-                    <h3>GitHub</h3>
-                    <a href="https://github.com/Biyasha" target="_blank">
-                        github.com/Biyasha
-                    </a>
+                <div class="experience-content">
+
+                   
+                    <div class="experience-top">
+                        <span class="experience-type">DATA SCIENCE & AI</span>
+                        <span class="experience-date">
+                            Dec 2026 – Jan 2027 · Online
+                        </span>
+                    </div>
+
+                    <h3>InternCircle</h3>
+
+                    <h4>Virtual Intern – Data Science & AI</h4>
+
+                    <p>
+                        Selected for a one-month virtual internship focused on
+                        Data Science and Artificial Intelligence. Working on
+                        five assigned, project-based tasks involving practical
+                        data analysis, Python programming and data-driven
+                        problem-solving, with submissions reviewed by mentors.
+                    </p>
+
+                    <span class="experience-status ongoing">
+                        <i class="fa-solid fa-circle"></i>
+                        Ongoing
+                    </span>
+
+
                 </div>
-            </div>
+            </article>
 
-            <div class="contact-card">
-                <i class="fab fa-linkedin"></i>
-                <div>
-                    <h3>LinkedIn</h3>
-                    <a href="https://www.linkedin.com/in/dominic-biyasha/" target="_blank">
-                        linkedin.com/in/dominic-biyasha
-                    </a>
+
+            <!-- FORAGE -->
+            <article class="experience-card">
+
+                <div class="experience-icon">
+                    <i class="fa-solid fa-laptop-code"></i>
                 </div>
-            </div>
 
-            <div class="contact-card">
-                <i class="fab fa-twitter"></i>
-                <div>
-                    <h3>Twitter</h3>
-                    <a href="https://x.com/DBiyasha" target="_blank">
-                        x.com/DBiyasha
-                    </a>
+                <div class="experience-content">
+
+                    <div class="experience-top">
+                        <span class="experience-type">
+                            SOFTWARE ENGINEERING
+                        </span>
+
+                        <span class="experience-date">
+                            July 2026 · Virtual
+                        </span>
+                    </div>
+
+                    <h3>Commonwealth Bank — Forage</h3>
+
+                    <h4>
+                        Introduction to Software Engineering
+                        Job Simulation
+                    </h4>
+
+                    <p>
+                        Completed practical tasks involving website
+                        creation, financial cybersecurity, website
+                        styling and preparing a web hosting proposal.
+                    </p>
+
+                    <span class="experience-status completed">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Completed
+                    </span>
+
                 </div>
-            </div>
-        </div>
-
-        <div class="connect-btn">
-            <div class="connect-btn">
-
-                <a href="hire.html" class="btn">
-                    Let's Connect
-                </a>
-            </div>
-            <div class="connect-btn">
-                <a href="resume/Dominic_Biyasha_Resume.pdf" target="_blank" class="btn">
-
-                    Download Resume
-
-                </a>
-            </div>
+            </article>
 
         </div>
 
     </section>
-    <button id="topBtn">
 
-        <i class="fa-solid fa-arrow-up"></i>
 
-    </button>
-    <script>window.addEventListener("load", () => {
-
-            setTimeout(() => {
-
-                const loader = document.getElementById("loader");
-
-                loader.style.opacity = "0";
-                loader.style.visibility = "hidden";
-
-            }, 2000);
-
-        });
-        window.addEventListener("scroll", () => {
-
-            let scroll =
-
-                document.documentElement.scrollTop;
-
-            let height =
-
-                document.documentElement.scrollHeight -
-
-                document.documentElement.clientHeight;
-
-            let width = (scroll / height) * 100;
-
-            document.getElementById("progress-bar").style.width =
-
-                width + "%";
-
-        });
-        const topBtn = document.getElementById("topBtn");
-
-        window.addEventListener("scroll", () => {
-
-            if (window.scrollY > 400) {
-
-                topBtn.style.display = "block";
-
-            }
-
-            else {
-
-                topBtn.style.display = "none";
-
-            }
-
-        });
-
-        topBtn.onclick = () => {
-
-            window.scrollTo({
-
-                top: 0,
-
-                behavior: "smooth"
-
-            });
-
-        }
-    </script>
-    <script>
-        const sections = document.querySelectorAll("section");
-        const navLinks = document.querySelectorAll("nav a");
-
-        window.addEventListener("scroll", () => {
-
-            let current = "";
-
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 150;
-                const sectionHeight = section.offsetHeight;
-
-                if (scrollY >= sectionTop &&
-                    scrollY < sectionTop + sectionHeight) {
-                    current = section.getAttribute("id");
-                }
-            });
-
-            navLinks.forEach(link => {
-                link.classList.remove("active");
-
-                if (link.getAttribute("href") === "#" + current) {
-                    link.classList.add("active");
-                }
-            });
-
-        });
-    </script>
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- EDUCATION SECTION -->
     
-</body>
+    <section class="section education-section" id="education">
 
+        <span class="section-label">MY ACADEMIC JOURNEY</span>
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <p class="education-description">
+            Building a strong academic foundation in computer science
+            and exploring emerging technologies.
+        </p>
+
+        <div class="education-card">
+            <div class="education-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <span class="education-year">2025 – 2029</span>
+
+            <h3>B.E. Computer Science and Engineering</h3>
+
+            <p class="education-specialization">
+                Specialization: Artificial Intelligence & Machine Learning
+            </p>
+
+            <p class="education-institute">
+                KGiSL Institute of Technology
+            </p>
+        </div>
+
+    </section>
+
+     <!-- CERTIFICATION SECTION -->
+
+    <section class="section certifications-section" id="certifications">
+
+        <span class="section-label">CONTINUOUS LEARNING</span>
+        <h2 class="section-title">My <span>Certifications</span></h2>
+
+        <p class="certifications-description">
+            Courses and professional learning experiences
+            that support my technical development.
+        </p>
+
+        
+        <div class="certification-grid">
+
+            <!-- 1. Nestlé Resilience -->
+
+            <div class="certification-card">
+                <div class="certification-icon">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+
+                <span class="certification-type">E-LEARNING</span>
+
+                <h3>Nestlé E-Learning 2026 | Resilience</h3>
+
+                <p class="certification-issuer">
+                    Nestlé Purina North America
+                </p>
+
+                <p>
+                    Successfully completed the Resilience learning
+                    module, focusing on adaptability, decision-making
+                    and learning from challenges.
+                </p>
+
+                <span class="certification-date">September 2026</span>
+                <a href="assets\certificates\file.pdf"
+                    class="certificate-btn" target="_blank">
+                    <i class="fa-solid fa-eye"></i>
+                    View Certificate
+                </a>
+            </div>
+
+            <!-- 2. Commonwealth Bank Forage -->
+
+            <div class="certification-card">
+                <div class="certification-icon">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+
+                <span class="certification-type">VIRTUAL JOB SIMULATION</span>
+
+                <h3>Introduction to Software Engineering</h3>
+
+                <p class="certification-issuer">
+                    Commonwealth Bank – Forage
+                </p>
+
+                <p>
+                    Completed practical tasks involving website
+                    creation, financial cybersecurity, website styling
+                    and preparing a web hosting proposal.
+                </p>
+
+                <span class="certification-date">July 2026</span>
+                <a href="https://www.theforage.com/completion-certificates/2sNmYuurxgpFYawco/wJMjCSKFhuj97x6F3_2sNmYuurxgpFYawco_6a60d8bc9c63ff070b065668_1784822446442_completion_certificate.pdf"
+                    class="certificate-btn" target="_blank">
+                    <i class="fa-solid fa-eye"></i>
+                    View Certificate
+                </a>
+            </div>
+
+            <!-- 3. Introduction to Databases -->
+
+            <div class="certification-card">
+                <div class="certification-icon">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+
+                <span class="certification-type">TECHNICAL CERTIFICATION</span>
+
+                <h3>Introduction to Databases (SQL)</h3>
+
+                <p class="certification-issuer">
+                    NxtWave CCBP 4.0 Academy
+                </p>
+
+                <p>
+                    Completed a learning module on database
+                    fundamentals and SQL.
+                </p>
+
+                <span class="certification-date">April 2026</span>
+                <a href="https://certificates.ccbp.in/academy/introduction-to-databases?id=TABYGCPEAN"
+                class="certificate-btn" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    Verify Certificate
+                </a>
+            </div>
+
+            <!-- 4. Responsive Website -->
+
+            <div class="certification-card">
+                <div class="certification-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+
+                <span class="certification-type">WEB DEVELOPMENT</span>
+
+                <h3>Build Your Own Responsive Website</h3>
+
+                <p class="certification-issuer">
+                    NxtWave CCBP 4.0 Academy
+                </p>
+
+                <p>
+                    Completed a web development module covering
+                    Bootstrap and CSS Flexbox for responsive layouts.
+                </p>
+
+                <span class="certification-date">January 2026</span>
+                <a href="https://certificates.ccbp.in/academy/build-your-own-responsive-website?id=CAZHTMURNE"
+                class="certificate-btn" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    Verify Certificate
+                </a>
+            </div>
+
+            <!-- 5. Static Website -->
+
+            <div class="certification-card">
+                <div class="certification-icon">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+
+                <span class="certification-type">WEB DEVELOPMENT</span>
+
+                <h3>Build Your Own Static Website</h3>
+
+                <p class="certification-issuer">
+                    NxtWave CCBP 4.0 Academy
+                </p>
+
+                <p>
+                    Completed a web development module covering
+                    HTML and CSS fundamentals.
+                </p>
+
+                <span class="certification-date">November 2025</span>
+                <a href="https://certificates.ccbp.in/academy/static-website?id=MAMGLAUTER"
+                class="certificate-btn" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    Verify Certificate
+                </a>
+            </div>
+
+        </div>
+
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    
+    <section class="section contact-section" id="contact">
+
+        <span class="section-label">LET'S CONNECT</span>
+
+        <h2 class="section-title">
+            Get In <span>Touch</span>
+        </h2>
+
+        <p class="contact-description">
+            Have an opportunity, collaboration idea or just want
+            to connect? I'd love to hear from you!
+        </p>
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <h3>Let's Start a Conversation</h3>
+
+            <p>
+                Feel free to reach out. I'm always open to
+                connecting with people and exploring new opportunities.
+            </p>
+
+            <button type="button"
+                    class="contact-email-btn"
+                    id="open-contact-modal">
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Me an Email
+            </button>
+
+            <div class="contact-socials">
+
+                <a href="https://github.com/Biyasha"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/dominic-biyasha/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- CONTACT POPUP MODAL -->
+
+        <div class="contact-modal" id="contact-modal"
+            aria-hidden="true">
+
+            <div class="contact-modal-content"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="modal-title">
+
+                <button type="button"
+                        class="modal-close"
+                        id="close-contact-modal"
+                        aria-label="Close contact form">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <h3 id="modal-title">Send Me a Message</h3>
+
+                <p>I'd love to hear from you!</p>
+
+                <form id="contact-form" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="contact-name">Your Name</label>
+                        <input type="text" id="contact-name"
+                            name="name" required
+                            placeholder="Enter your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-email">Your Email</label>
+                        <input type="email" id="contact-email"
+                            name="email" required
+                            placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject"
+                            name="subject" required
+                            placeholder="Enter subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message"
+                                name="message" rows="4"
+                                required
+                                placeholder="Write your message..."></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="contact-email-btn"
+                            id="send-message-btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Send Message</span>
+                    </button>
+
+                    <p id="form-status"
+                    class="form-status"
+                    role="status"
+                    aria-live="polite"></p>
+
+                </form>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">DB<span>.</span></a>
+
+                <p>
+                    Dominic Biyasha
+                </p>
+
+                <span class="footer-tagline">
+                    Computer Science Student | Exploring Technology & Building Projects
+                </span>
+            </div>
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/Biyasha"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/dominic-biyasha/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="year"></span> Dominic Biyasha.
+                All rights reserved.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                Back to Top
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
 </html>

@@ -12,7 +12,7 @@ This portfolio showcases my skills, education, certifications, projects, and pro
 
 ## 📸 Portfolio Preview
 
-![Portfolio Preview](assets/Screenshot 2026-12-31 145927.png)
+![Portfolio Preview](assets/Screenshot%202026-12-31%20145927.png)
 
 ---
 

@@ -1,90 +1,93 @@
-# 🌐 Dominic Biyasha Portfolio
+# 🌐 Dominic Biyasha | Developer Portfolio
 
-Welcome to my personal portfolio website!
+Welcome to my personal developer portfolio! This website showcases my technical skills, projects, academic background, certifications, and professional learning journey.
 
-This portfolio showcases my skills, education, certifications, projects, and provides an easy way to connect with me.
+## 🚀 Live Portfolio
 
-## 🚀 Live Website
-
-🔗 **https://biyasha.github.io/My_portfolio/**
-
----
+🔗 **[Visit My Portfolio](https://biyasha.github.io/My_portfolio/)**
 
 ## 📸 Portfolio Preview
 
 ![Portfolio Preview](assets/Screenshot%202026-07-06%20191700.png)
 
----
+## 👨‍💻 About Me
 
-## 👩‍💻 About Me
+Hi! I'm **Dominic Biyasha**, a Computer Science and Engineering undergraduate specializing in **Artificial Intelligence and Machine Learning** at **KGiSL Institute of Technology**.
 
-Hi! I'm **Dominic Biyasha**, an Artificial Intelligence & Machine Learning undergraduate at **KGiSL Institute of Technology**.
+I'm passionate about programming, software development, and exploring emerging technologies.
 
-I'm passionate about:
-- 🤖 Artificial Intelligence
-- 💻 Software Development
-- 🌐 Web Development
-- 🐍 Python Programming
-- 📊 Problem Solving
-
----
+**Areas of Interest:**
+- Python Programming
+- Artificial Intelligence & Machine Learning
+- Software Development
+- Web Technologies
+- Cloud Computing & DevOps
 
 ## ✨ Features
 
-- Responsive Design
-- Modern UI/UX
-- Animated Hero Section
-- Skills Progress Animation
-- Education Timeline
-- Certificates Section
-- Projects Showcase
-- Resume Download
-- Working Contact Form (EmailJS)
-- Hire Me Page
-- Smooth Scrolling
-- GitHub Pages Deployment
+- Responsive design for desktop, tablet, and mobile
+- Modern dark and light themes
+- Animated hero section with typing effect
+- Interactive navigation with animated mobile menu
+- About Me section
+- Technical skills showcase
+- Project portfolio with source code links
+- Experience and programs section
+- Education timeline
+- Certifications with certificate links
+- Resume download
+- Interactive contact form powered by EmailJS
+- Smooth scrolling and navigation effects
 
----
+## 🛠️ Technologies Used
 
-## 🛠️ Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- EmailJS
-- Font Awesome
-
----
+| Category | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| Icons | Font Awesome |
+| Email Integration | EmailJS |
+| Version Control | Git, GitHub |
+| Deployment | GitHub Pages |
 
 ## 📂 Project Structure
 
-```
+```text
 My_portfolio/
 │
 ├── index.html
-├── contact.html
-├── hire.html
-├── style.css
-├── contact.css
-├── hire.css
 ├── logo.png
 ├── main.jpg
-├── resume/
-└── README.md
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── assets/
+│   ├── images/
+│   ├── projects/
+│   └── certificates/
+│
+└── resume/
+    └── Dominic_Biyasha_A_Resume.pdf
 ```
 
----
+## 📌 Featured Projects
 
-## 📬 Contact
+- **AI StudyMate** – AI-powered document learning companion.
+- **PyXcel** – AI-powered spreadsheet desktop application.
+- **Titanic EDA** – Exploratory data analysis using Python.
+- **Data Visualization** – Data analysis and visualization using Python.
 
-📧 Email: **dominicbiyasha@gmail.com**
+## 📬 Connect With Me
 
-🐙 GitHub: **https://github.com/Biyasha**
+- **GitHub:** [Biyasha](https://github.com/Biyasha)
+- **LinkedIn:** [Dominic Biyasha](https://www.linkedin.com/in/dominic-biyasha/)
 
-💼 LinkedIn: **https://www.linkedin.com/in/dominic-biyasha/**
-
-🌐 Portfolio: **https://biyasha.github.io/My_portfolio/**
+For enquiries and collaborations, please use the contact form on my portfolio website.
 
 ---
 
 ⭐ Thank you for visiting my portfolio!
+
